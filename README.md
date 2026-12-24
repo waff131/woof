@@ -2,7 +2,7 @@
 
 QML template with **woof** component library
 
-## VERSION 1.0.0
+## v100
 
 - made ui/woof a submodule.
 - Added a reusable **Text** component.
@@ -15,7 +15,7 @@ QML template with **woof** component library
 
 ## Versioning
 
-This app uses **Major.Minor.Patch**
+This app uses **Major Minor Patch**
 
 - **Major:** big changes that may break existing features.
 - **Minor:** new features that don't break anything.
