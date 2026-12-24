@@ -1,4 +1,4 @@
-# WoofUi
+# Woof
 
 QML template with **woof** component library
 
