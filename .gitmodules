@@ -1,0 +1,3 @@
+[submodule "app/ui/woof"]
+	path = app/ui/woof
+	url = https://github.com/waff131/woofUi.git

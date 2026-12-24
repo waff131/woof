@@ -1,0 +1,5 @@
+build/
+.cache/
+.qmlls.ini
+push.sh
+compile_commands.json
