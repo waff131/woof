@@ -5,15 +5,16 @@ QML template with **woof** component library
 ## v100
 
 - made ui/woof a submodule.
+- Tags updated.
 - Added a reusable **Text** component.
-- Removed push.sh.
+- updated README format.
 - Fixed Bugs.
 
-## Status
+## Status [1]
 
 ***Mostly* Stable and actively maintained.** New updates are on the way.
 
-## Versioning
+## Versioning [2]
 
 This app uses **Major Minor Patch**
 
@@ -23,14 +24,15 @@ This app uses **Major Minor Patch**
 
 A **major** update resets minor and patch to `0`. A **minor** update resets patch to `0`.
 
-## Fonts used in making of this application
+## Fonts used in making of this application [3]
 
 - fredoka [https://fonts.google.com/specimen/Fredoka]
 
-## Tags (in comments)
+## Tags (in comments) [4]
 
-- **[self note]:** _a note to waff_
+- **[self note]:** a note to *waff*.
+- **[note]:** a note to the **user**.
 
-## How comments were added
+## How comments were added [5]
 
 Theres no specific pattern. Comments were added when they were needed.
