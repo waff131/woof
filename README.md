@@ -5,7 +5,7 @@ QML template with **woof** component library
 ## v100
 
 - made ui/woof a submodule.
-- Tags updated.
+- Tags [4] updated.
 - Added a reusable **Text** component.
 - updated README format.
 - Fixed Bugs.
